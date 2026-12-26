@@ -1,0 +1,55 @@
+# Local SQLite databases & journal files
+parking.db
+parking_backup.db
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# TLS certificates & private keys
+cert.pem
+key.pem
+*.pem
+*.key
+
+# Environment secrets & local startup script (often contains tokens/passwords)
+.env
+.env.*
+!.env.example
+start.ps1
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local backup folders
+backup_v1/
+backups/
+smart_parking_backup/
+
+# Old backup, snapshot, patch & scratch files in root folder
+parking_system_backup*.py
+parking_system_admin_horizontal_*.py
+parking_system_ai_dashboard.py
+parking_system_ai_history.py
+parking_system_fixed_forms.py
+parking_system_stage*.py
+parking_system_website_v*.py
+patch_stage*.py
+stage5c_inspect.txt
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Optional: uncomment if any file exceeds 100 MB or shouldn't be uploaded
+# *.pkl
+# dataset.csv
+# parking_history.csv
+# synthetic_parking_4bay.csv
+
+blynk_token.txt
